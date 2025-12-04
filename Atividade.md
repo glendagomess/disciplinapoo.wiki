@@ -5,4 +5,3 @@
 Declarar um vetor com tamanho fixo, indica quantas posições ele terá, mas elas começam vazias ou com valores padrão.
 Inicializar com valores específicos, cria o vetor com os valores dentro desde o começo.
 
-# 3. 
